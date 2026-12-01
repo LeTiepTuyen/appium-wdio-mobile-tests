@@ -1,0 +1,12 @@
+{
+  "android-emulator": {
+    "capabilities": {
+      "platformName": "Android",
+      "appium:automationName": "UiAutomator2",
+      "appium:deviceName": "Android Emulator",
+      "appium:appWaitActivity": "com.wdiodemoapp.MainActivity",
+      "appium:autoGrantPermissions": true,
+      "appium:newCommandTimeout": 240
+    }
+  }
+}
